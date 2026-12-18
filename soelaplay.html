@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoelaPlay — Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">Soela</a>
+      <div class="nav-links">
+        <a href="index.html"><span data-lang="ja">一覧</span><span data-lang="en">All Apps</span></a>
+        <a href="privacy.html"><span data-lang="ja">プライバシー</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" onclick="toggleLang()">EN / 日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div data-lang="ja">
+      <span class="badge">動画プレイヤー＆保管庫</span>
+      <h1>SoelaPlay サポート</h1>
+      <p class="lead">ジェスチャー操作・区間ループ・Face ID ロック付き保管庫を備えた、完全オフライン動画プレイヤー。</p>
+
+      <h2>主な機能</h2>
+      <ul>
+        <li>真の全画面再生（左右スワイプ高精度シーク、左右ダブルタップスキップ、長押し2倍速、ピンチズーム、左端明るさ調整、誤タッチロック）</li>
+        <li>Face ID / Touch ID で保護できるアプリ内「保管庫」（iCloud バックアップ除外・元ファイル名と撮影日時を保持して取り込み）</li>
+        <li>写真ピッカー（非表示アルバム含む）および「ファイル」アプリからの直接再生・一括取り込み</li>
+        <li>A-B 区間ループ、コマ送り、再生速度変更、外付けキーボードショートカット対応</li>
+        <li>iPhone・iPad の画面サイズに最適化したレスポンシブ設計</li>
+      </ul>
+
+      <h2>よくある質問</h2>
+      <div class="box">
+        <h3>Q. 保管庫に取り込んだ動画はどこに保存されますか？</h3>
+        <p>すべてお使いの端末内のアプリ専用領域に保存され、iCloud バックアップの対象外となります。外部サーバーへの送信は一切行いません。</p>
+
+        <h3>Q. 写真の「非表示」アルバムの動画も再生できますか？</h3>
+        <p style="margin:0">右上の「＋」ボタンから Apple 標準の写真ピッカーを開くことで、非表示アルバムの動画も安全に選択・再生または保管庫へ取り込めます。</p>
+      </div>
+
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告やご要望は <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaPlay%5D%20">soela.apps@gmail.com</a> までお気軽にご連絡ください。</p>
+      <p><a href="privacy.html">プライバシーポリシーを見る →</a></p>
+    </div>
+
+    <div data-lang="en">
+      <span class="badge">Video Player & Safe</span>
+      <h1>SoelaPlay Support</h1>
+      <p class="lead">Offline video player with gesture controls, A-B loop, and a Face ID protected private vault.</p>
+
+      <h2>Key Features</h2>
+      <ul>
+        <li>True edge-to-edge fullscreen playback (precision swipe scrub, double-tap skip, hold for 2x, pinch zoom, brightness swipe, touch lock)</li>
+        <li>Private in-app Vault protected by Face ID / Touch ID (excluded from iCloud backup, preserving original filenames & timestamps)</li>
+        <li>Direct playback and import from the system Photos Picker (including Hidden album) and Files</li>
+        <li>A-B segment loop, frame stepping, playback speed controls, and hardware keyboard shortcuts</li>
+        <li>Responsive layout optimized for both iPhone and iPad</li>
+      </ul>
+
+      <h2>FAQ</h2>
+      <div class="box">
+        <h3>Q. Where are vaulted videos stored?</h3>
+        <p>All vaulted videos stay inside the app's dedicated private storage on your device and are excluded from iCloud backups. Nothing is ever sent to external servers.</p>
+
+        <h3>Q. Can I play videos from the Photos Hidden album?</h3>
+        <p style="margin:0">Yes — tap the "+" button to open Apple's native Photos Picker, where you can safely select Hidden videos for direct playback or vault import.</p>
+      </div>
+
+      <h2>Contact</h2>
+      <p>For bug reports or feedback, please email <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaPlay%5D%20">soela.apps@gmail.com</a>.</p>
+      <p><a href="privacy.html">View Privacy Policy →</a></p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Daisuke Takasao (Soela Apps) · <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    if (navigator.language && !navigator.language.startsWith('ja')) {
+      document.body.classList.add('en');
+    }
+    function toggleLang() {
+      document.body.classList.toggle('en');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoelaWeb — Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">Soela</a>
+      <div class="nav-links">
+        <a href="index.html"><span data-lang="ja">一覧</span><span data-lang="en">All Apps</span></a>
+        <a href="privacy.html"><span data-lang="ja">プライバシー</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" onclick="toggleLang()">EN / 日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div data-lang="ja">
+      <span class="badge">iPhone ブラウザ</span>
+      <h1>SoelaWeb サポート</h1>
+      <p class="lead">画面端まで広く使える、軽快・純正風の全画面Webブラウザ。</p>
+
+      <h2>主な機能</h2>
+      <ul>
+        <li>画面幅いっぱいまで使えるスッキリとした閲覧レイアウト</li>
+        <li>スクロール中のメニュー＆ステータスバー自動非表示（2本指タップで手動切替にも対応）</li>
+        <li>ピンチイン・上スワイプで開くタブ一覧、タブ固定、プライベートブラウズ</li>
+        <li>Safari のブックマーク HTML インポート対応、ドメインごとの拡大率記憶</li>
+        <li>軽量コンテンツブロッカー、デスクトップ版サイト表示、引っ張って更新</li>
+      </ul>
+
+      <h2>よくある質問</h2>
+      <div class="box">
+        <h3>Q. メニューやアドレスバーが消えたときはどう戻せますか？</h3>
+        <p>画面を少し上へスクロールするか、画面を<strong>2本指でタップ</strong>するとメニューとアドレスバーの表示／非表示をいつでも切り替えられます。</p>
+
+        <h3>Q. ブックマークはどこに保存されますか？</h3>
+        <p style="margin:0">すべてお使いのiPhone内のアプリ専用領域に保存されます。外部サーバーへの送信は一切行いません。</p>
+      </div>
+
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告やご要望は <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaWeb%5D%20">soela.apps@gmail.com</a> までお気軽にご連絡ください。</p>
+      <p><a href="privacy.html">プライバシーポリシーを見る →</a></p>
+    </div>
+
+    <div data-lang="en">
+      <span class="badge">iPhone Browser</span>
+      <h1>SoelaWeb Support</h1>
+      <p class="lead">Fast, clean, edge-to-edge full-width web browser for iPhone.</p>
+
+      <h2>Key Features</h2>
+      <ul>
+        <li>Edge-to-edge full-width layout without visual clutter</li>
+        <li>Auto-hiding toolbar and status bar while scrolling (plus 2-finger tap toggle)</li>
+        <li>Tab grid with pinch-to-overview, pinned tabs, and Private Browsing</li>
+        <li>Safari HTML bookmark import and per-domain zoom memory</li>
+        <li>Lightweight content blocker, Request Desktop Site, and pull-to-refresh</li>
+      </ul>
+
+      <h2>FAQ</h2>
+      <div class="box">
+        <h3>Q. How do I show or hide the menu and address bar manually?</h3>
+        <p>Tap anywhere with <strong>two fingers</strong> to toggle full-screen chrome visibility at any time.</p>
+
+        <h3>Q. Where are my bookmarks stored?</h3>
+        <p style="margin:0">All bookmarks and settings remain in the app's dedicated storage on your device and are never uploaded to external servers.</p>
+      </div>
+
+      <h2>Contact</h2>
+      <p>For bug reports or feedback, please email <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaWeb%5D%20">soela.apps@gmail.com</a>.</p>
+      <p><a href="privacy.html">View Privacy Policy →</a></p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Daisuke Takasao (Soela Apps) · <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    if (navigator.language && !navigator.language.startsWith('ja')) {
+      document.body.classList.add('en');
+    }
+    function toggleLang() {
+      document.body.classList.toggle('en');
+    }
+  </script>
+</body>
+</html>

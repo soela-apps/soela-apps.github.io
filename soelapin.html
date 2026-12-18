@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoelaPin — Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">Soela</a>
+      <div class="nav-links">
+        <a href="index.html"><span data-lang="ja">一覧</span><span data-lang="en">All Apps</span></a>
+        <a href="privacy.html"><span data-lang="ja">プライバシー</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" onclick="toggleLang()">EN / 日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div data-lang="ja">
+      <span class="badge pin">写真ジオタグ＆GPS移動ログ</span>
+      <h1>SoelaPin サポート</h1>
+      <p class="lead">ミラーレス・一眼カメラで撮影した写真に、あとから簡単に正確な位置情報（GPS）を書き込めるジオタグアプリ。</p>
+
+      <h2>主な機能</h2>
+      <ul>
+        <li><strong>移動ログ記録（無料）：</strong>省電力／標準／高精度を選べるGPS記録。リアルタイム自動保存＆中断復旧、ウィジェット・ショートカット・Apple Watch からのワンタップ操作に対応。</li>
+        <li><strong>地図で付与＆自動マッチ：</strong>撮影日時と移動ログ（またはiPhone基準写真）から位置を自動照合し、写真の再圧縮なしでEXIF位置情報を直接書き込み（無料版は1回5枚までお試し可能）。</li>
+        <li><strong>SoelaPin Pro（買い切り）：</strong>常時オート保険ログ（録り忘れ防止）、一括ジオタグの枚数無制限、GPX読み込み・書き出し、お気に入りスポット無制限。</li>
+      </ul>
+
+      <h2>よくある質問</h2>
+      <div class="box">
+        <h3>Q. 機種変更や再インストール後に Pro 版を復元できますか？</h3>
+        <p>はい。「設定」タブ →「SoelaPin Pro の詳細・確認」を開き、画面下部の<strong>「購入を復元する」</strong>をタップしてください（同じ Apple Account が必要です）。</p>
+
+        <h3>Q. 記録中にアプリが強制終了してしまったらデータは消えますか？</h3>
+        <p>移動ログは記録中にリアルタイムで端末内へ自動保存されます。次回起動時に「中断復旧」として自動復元され、続きから再開できます。</p>
+
+        <h3>Q. 移動ログや写真は外部に送信されますか？</h3>
+        <p style="margin:0">いいえ。記録された移動ログやスポット情報はすべて端末内のアプリ専用領域に保存され、外部サーバーへ送信されることはありません。</p>
+      </div>
+
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告やご要望は <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaPin%5D%20">soela.apps@gmail.com</a> までお気軽にご連絡ください。</p>
+      <p><a href="privacy.html">プライバシーポリシーを見る →</a></p>
+    </div>
+
+    <div data-lang="en">
+      <span class="badge pin">Photo Geotag & GPS Logger</span>
+      <h1>SoelaPin Support</h1>
+      <p class="lead">Record GPS tracks on your iPhone and batch-write accurate location metadata to your camera photos without recompression.</p>
+
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>GPS Track Logging (Free):</strong> Power-saving to high-accuracy logging with real-time checkpointing, crash recovery, Widgets, Shortcuts, and Apple Watch remote control.</li>
+        <li><strong>Map Tag & Auto Match:</strong> Match camera photos by timestamp against GPS logs or iPhone reference photos and write EXIF location directly (up to 5 photos per batch free).</li>
+        <li><strong>SoelaPin Pro (One-time purchase):</strong> Always-on ultra-low-power backup logging, unlimited batch geotagging, GPX import & export, and unlimited favorite spots.</li>
+      </ul>
+
+      <h2>FAQ</h2>
+      <div class="box">
+        <h3>Q. How do I restore SoelaPin Pro on a new device?</h3>
+        <p>Open the <strong>Settings</strong> tab → <strong>SoelaPin Pro</strong>, and tap <strong>Restore Purchases</strong> while signed in with the same Apple Account.</p>
+
+        <h3>Q. Are my GPS logs or photos uploaded anywhere?</h3>
+        <p style="margin:0">No. All GPS logs and saved spots remain strictly in the app's dedicated storage on your device.</p>
+      </div>
+
+      <h2>Contact</h2>
+      <p>For bug reports or feedback, please email <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaPin%5D%20">soela.apps@gmail.com</a>.</p>
+      <p><a href="privacy.html">View Privacy Policy →</a></p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Daisuke Takasao (Soela Apps) · <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    if (navigator.language && !navigator.language.startsWith('ja')) {
+      document.body.classList.add('en');
+    }
+    function toggleLang() {
+      document.body.classList.toggle('en');
+    }
+  </script>
+</body>
+</html>

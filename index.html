@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soela Apps — Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">Soela</a>
+      <div class="nav-links">
+        <a href="soelaweb.html">SoelaWeb</a>
+        <a href="soelapin.html">SoelaPin</a>
+        <a href="privacy.html"><span data-lang="ja">プライバシー</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" onclick="toggleLang()">EN / 日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div data-lang="ja">
+      <h1>Soela Apps サポート</h1>
+      <p class="lead">毎日のiPhoneにそっと寄り添う、シンプルで軽快なユーティリティアプリシリーズです。</p>
+
+      <div class="grid">
+        <a class="card" href="soelaweb.html">
+          <span class="badge">ブラウザ</span>
+          <h3>SoelaWeb</h3>
+          <p>画面端まで広く使える、軽快・純正風の全画面ブラウザ。</p>
+        </a>
+        <a class="card" href="soelapin.html">
+          <span class="badge pin">写真・GPS</span>
+          <h3>SoelaPin</h3>
+          <p>カメラ写真へのGPS一括ジオタグ＆移動ログ記録アプリ。</p>
+        </a>
+        <div class="card">
+          <span class="badge soon">準備中</span>
+          <h3>SoelaVolt / SoelaVer / SoelaPlay</h3>
+          <p>バッテリー確認・アプリ更新チェック・動画保管庫を順次公開予定。</p>
+        </div>
+      </div>
+
+      <h2>プライバシーの基本方針</h2>
+      <div class="box">
+        <p>Soela シリーズは、ユーザーの皆さまのプライバシーを最優先に設計しています。アプリ内の設定・ブックマーク・移動ログなどのデータはすべてお使いの端末内のアプリ専用領域に保存され、開発者のサーバーへの送信や広告トラッキングは一切行いません。</p>
+        <p style="margin:0"><a href="privacy.html">プライバシーポリシー全文を見る →</a></p>
+      </div>
+
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告や機能のご要望は、下記のサポート窓口までご連絡ください。</p>
+      <div class="box">
+        <p style="margin:0"><strong>開発者：</strong>Daisuke Takasao<br>
+        <strong>メール：</strong><a href="mailto:soela.apps@gmail.com">soela.apps@gmail.com</a></p>
+      </div>
+    </div>
+
+    <div data-lang="en">
+      <h1>Soela Apps Support</h1>
+      <p class="lead">Simple, lightweight iPhone utilities designed to fit quietly into everyday use.</p>
+
+      <div class="grid">
+        <a class="card" href="soelaweb.html">
+          <span class="badge">Browser</span>
+          <h3>SoelaWeb</h3>
+          <p>Fast, clean, edge-to-edge full-width web browser for iPhone.</p>
+        </a>
+        <a class="card" href="soelapin.html">
+          <span class="badge pin">Photo & GPS</span>
+          <h3>SoelaPin</h3>
+          <p>GPS movement logger & batch photo EXIF geotagging for camera shooters.</p>
+        </a>
+        <div class="card">
+          <span class="badge soon">Coming Soon</span>
+          <h3>SoelaVolt / SoelaVer / SoelaPlay</h3>
+          <p>Battery monitor, app update tracker, and private media vault.</p>
+        </div>
+      </div>
+
+      <h2>Privacy First</h2>
+      <div class="box">
+        <p>All Soela apps are built with privacy by default. Your bookmarks, settings, and GPS logs are stored in the app's dedicated storage on your device. We do not collect personal data, run analytics, or track you across apps.</p>
+        <p style="margin:0"><a href="privacy.html">Read the full Privacy Policy →</a></p>
+      </div>
+
+      <h2>Contact</h2>
+      <div class="box">
+        <p style="margin:0"><strong>Developer:</strong> Daisuke Takasao<br>
+        <strong>Email:</strong> <a href="mailto:soela.apps@gmail.com">soela.apps@gmail.com</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Daisuke Takasao (Soela Apps) · <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    if (navigator.language && !navigator.language.startsWith('ja')) {
+      document.body.classList.add('en');
+    }
+    function toggleLang() {
+      document.body.classList.toggle('en');
+    }
+  </script>
+</body>
+</html>

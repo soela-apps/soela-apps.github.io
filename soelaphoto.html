@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoelaPhoto — Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">Soela</a>
+      <div class="nav-links">
+        <a href="index.html"><span data-lang="ja">一覧</span><span data-lang="en">All Apps</span></a>
+        <a href="privacy.html"><span data-lang="ja">プライバシー</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" onclick="toggleLang()">EN / 日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div data-lang="ja">
+      <span class="badge">写真・カレンダー・地図</span>
+      <h1>SoelaPhoto サポート</h1>
+      <p class="lead">縦スクロールのカレンダー、2Dリール振り返り、撮影地マップがひとつにまとまった、軽快でシンプルな写真ビューア。</p>
+
+      <h2>主な機能</h2>
+      <ul>
+        <li>連続縦スクロールの月カレンダー（上＝過去／下＝未来）で思い出を直感的にブラウジング</li>
+        <li>2D リール振り返りビュー（縦スワイプで日付移動、横スワイプでその日の写真をシームレス閲覧）</li>
+        <li>カレンダー ⇔ 撮影地マップ ⇔ 写真の情報（Exif）画面から近くの写真を1タップで検索</li>
+        <li>iPhone・iPad の画面サイズや横長2画面スプリット表示に最適化したレスポンシブ設計</li>
+        <li>年別・月別・すべて表示の切り替え、Live Text（テキスト認識）、お気に入り同期、非表示アルバムの Face ID / Touch ID ロック対応</li>
+        <li>広告なし・トラッキングなし・買い切り設計</li>
+      </ul>
+
+      <h2>よくある質問</h2>
+      <div class="box">
+        <h3>Q. 写真や設定データはどこに保存されますか？</h3>
+        <p>写真や動画はお使いの端末の標準写真ライブラリを参照して表示します。アプリ内の設定データは端末内のアプリ専用領域に保存され、開発者のサーバーへの送信や広告トラッキングは一切行いません。</p>
+
+        <h3>Q. 非表示アルバムのロックはどう使いますか？</h3>
+        <p style="margin:0">ライブラリメニューから「非表示」を選ぶと、Face ID / Touch ID による認証後に閲覧できます。</p>
+      </div>
+
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告やご要望は <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaPhoto%5D%20">soela.apps@gmail.com</a> までお気軽にご連絡ください。</p>
+      <p><a href="privacy.html">プライバシーポリシーを見る →</a></p>
+    </div>
+
+    <div data-lang="en">
+      <span class="badge">Photos, Calendar & Map</span>
+      <h1>SoelaPhoto Support</h1>
+      <p class="lead">A clean, fast photo viewer uniting a vertical scrolling calendar, 2D Reels-style browsing, and location maps.</p>
+
+      <h2>Key Features</h2>
+      <ul>
+        <li>Continuous vertical scrolling monthly calendar (past at top, recent at bottom) for effortless browsing</li>
+        <li>2D Reels-style memory view (swipe vertically for days, horizontally for photos from that day)</li>
+        <li>One-tap links between Calendar, Map pins, and nearby photo discovery from the EXIF info sheet</li>
+        <li>Responsive layout optimized for iPhone, iPad, and side-by-side split view</li>
+        <li>Years / Months / All timelines, Live Text, instant favorite sync, and Face ID / Touch ID lock for the Hidden album</li>
+        <li>No ads, no tracking, simple one-time ownership</li>
+      </ul>
+
+      <h2>FAQ</h2>
+      <div class="box">
+        <h3>Q. Where are my photos and settings stored?</h3>
+        <p>Photos and videos are read directly from your device's system Photos library. App settings stay inside the app's dedicated storage on your device. Nothing is sent to developer servers, and there is no ad tracking.</p>
+
+        <h3>Q. How does the Hidden album lock work?</h3>
+        <p style="margin:0">Select Hidden from the library menu to authenticate with Face ID / Touch ID before viewing.</p>
+      </div>
+
+      <h2>Contact</h2>
+      <p>For bug reports or feedback, please email <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaPhoto%5D%20">soela.apps@gmail.com</a>.</p>
+      <p><a href="privacy.html">View Privacy Policy →</a></p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Daisuke Takasao (Soela Apps) · <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    if (navigator.language && !navigator.language.startsWith('ja')) {
+      document.body.classList.add('en');
+    }
+    function toggleLang() {
+      document.body.classList.toggle('en');
+    }
+  </script>
+</body>
+</html>

@@ -27,8 +27,8 @@
       <h2>1. 個人情報の収集について</h2>
       <p>Daisuke Takasao が提供する Soela シリーズの各アプリ（以下「本アプリ」）は、ユーザーの個人情報を開発者または第三者のサーバーへ収集・送信しません。広告SDKや行動解析SDK、クロスアプリトラッキングも一切組み込んでいません。</p>
 
-      <h2>2. 端末内データの保存</h2>
-      <p>本アプリで作成・設定されるデータ（ブックマーク、タブ状態、GPS移動ログ、お気に入り地点、各種設定など）は、お使いの端末内のアプリ専用領域に保存されます。アプリを削除するとこれらの端末内データも削除されます。</p>
+      <h2>2. 端末内データおよび iCloud 保存</h2>
+      <p>本アプリで作成・設定されるデータ（ブックマーク、タブ状態、GPS移動ログ、お気に入り地点、各種設定など）は、お使いの端末内のアプリ専用領域に保存されます。また、SoelaPin の Pro 機能（iCloud Drive 同期）を利用する場合、移動ログやバックアップデータはお客様ご自身の Apple iCloud Drive 領域に安全に同期・保存されます。開発者または第三者のサーバーへ保存・送信されることは一切ありません。アプリを削除すると端末内データは削除されます。</p>
 
       <h2>3. 各権限の利用目的</h2>
       <ul>
@@ -41,7 +41,7 @@
       <h2>4. 外部通信について</h2>
       <ul>
         <li><strong>SoelaWeb：</strong>ユーザーが閲覧・検索を指示したWebサイトへ直接通信を行います。</li>
-        <li><strong>SoelaPin：</strong>地図表示のための Apple MapKit 通信、およびアプリ内課金（Pro版買い切り・購入復元）のための Apple StoreKit 通信のみを行います。</li>
+        <li><strong>SoelaPin：</strong>地図表示のための Apple MapKit 通信、アプリ内課金（Pro版買い切り・購入復元）のための Apple StoreKit 通信、および iCloud Drive 同期（ユーザーご自身の iCloud 領域へのアクセス）のみを行います。</li>
         <li><strong>SoelaPlay：</strong>外部サーバーへの通信は一切行わず、端末内のみで完結して動作します。</li>
       </ul>
 
@@ -59,8 +59,8 @@
       <h2>1. Data Collection</h2>
       <p>The Soela series apps developed by Daisuke Takasao do not collect, transmit, or sell your personal data. We do not include third-party advertising SDKs, analytics SDKs, or cross-app tracking.</p>
 
-      <h2>2. Local Storage</h2>
-      <p>All app data—including bookmarks, tab state, GPS movement logs, favorite spots, and preferences—is stored solely in the app's dedicated storage area on your device. Uninstalling the app removes its local data.</p>
+      <h2>2. Local & iCloud Storage</h2>
+      <p>All app data—including bookmarks, tab state, GPS movement logs, favorite spots, and preferences—is stored solely in the app's dedicated storage area on your device. When using SoelaPin Pro's iCloud Drive sync feature, movement logs and backups are synchronized directly and securely to your personal Apple iCloud Drive. Data is never stored on or transmitted to developer servers. Uninstalling the app removes its local data.</p>
 
       <h2>3. Permissions Usage</h2>
       <ul>
@@ -73,7 +73,7 @@
       <h2>4. Network Access</h2>
       <ul>
         <li><strong>SoelaWeb:</strong> Connects directly to the websites you choose to browse or search.</li>
-        <li><strong>SoelaPin:</strong> Uses Apple MapKit for map tiles/geocoding and Apple StoreKit for optional one-time Pro purchase and restoration.</li>
+        <li><strong>SoelaPin:</strong> Uses Apple MapKit for map tiles/geocoding, Apple StoreKit for optional one-time Pro purchase and restoration, and Apple CloudDocuments for optional personal iCloud Drive sync.</li>
         <li><strong>SoelaPlay:</strong> Operates completely offline on your device without external network communication.</li>
       </ul>
 

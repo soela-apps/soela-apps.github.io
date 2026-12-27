@@ -15,6 +15,7 @@
         <a href="soelapin.html">SoelaPin</a>
         <a href="soelaplay.html">SoelaPlay</a>
         <a href="soelaphoto.html">SoelaPhoto</a>
+        <a href="soelasnap.html">SoelaSnap</a>
         <button class="lang-btn" onclick="toggleLang()">EN / 日本語</button>
       </div>
     </div>
@@ -23,19 +24,20 @@
   <main>
     <div data-lang="ja">
       <h1>プライバシーポリシー</h1>
-      <p class="lead">最終更新日：2026年12月27日（対象：SoelaWeb / SoelaPin / SoelaPlay / SoelaPhoto / SoelaVolt / SoelaVer）</p>
+      <p class="lead">最終更新日：2026年12月27日（対象：SoelaWeb / SoelaPin / SoelaPlay / SoelaPhoto / SoelaSnap / SoelaVolt / SoelaVer）</p>
 
       <h2>1. 個人情報の収集について</h2>
       <p>Daisuke Takasao が提供する Soela シリーズの各アプリ（以下「本アプリ」）は、ユーザーの個人情報を開発者または第三者のサーバーへ収集・送信しません。広告SDKや行動解析SDK、クロスアプリトラッキングも一切組み込んでいません。</p>
 
       <h2>2. 端末内データおよび iCloud 保存</h2>
-      <p>本アプリで作成・設定されるデータ（ブックマーク、タブ状態、GPS移動ログ、お気に入り地点、カメラ解析キャッシュ、各種設定など）は、お使いの端末内のアプリ専用領域に保存されます。また、SoelaPin の iCloud Drive 同期や SoelaPhoto の iCloud 同期を利用する場合、対象データはお客様ご自身の Apple iCloud（iCloud Drive または CloudKit Private データベース）領域にのみ安全に同期・保存されます。開発者または第三者のサーバーへ保存・送信されることは一切ありません。アプリを削除すると端末内データは削除されます。</p>
+      <p>本アプリで作成・設定されるデータ（ブックマーク、タブ状態、GPS移動ログ、お気に入り地点、カメラ解析キャッシュ、仮置き・保管写真、各種設定など）は、お使いの端末内のアプリ専用領域に保存されます。また、SoelaPin の iCloud Drive 同期や SoelaPhoto の iCloud 同期を利用する場合、対象データはお客様ご自身の Apple iCloud（iCloud Drive または CloudKit Private データベース）領域にのみ安全に同期・保存されます。開発者または第三者のサーバーへ保存・送信されることは一切ありません。アプリを削除すると端末内データは削除されます。</p>
 
       <h2>3. 各権限の利用目的</h2>
       <ul>
-        <li><strong>位置情報（SoelaPin / SoelaPhoto）：</strong>SoelaPin では撮影時のGPS移動ログの記録、地図上の現在地表示、およびバックグラウンドでの録り忘れ防止ログ記録（Pro機能）のためにのみ端末内で使用します。SoelaPhoto では撮影地マップでの現在地表示（任意）のためにのみ端末内で使用します。位置情報データを外部サーバーへ送信することはありません。</li>
-        <li><strong>写真ライブラリ（SoelaPhoto / SoelaPin / SoelaWeb / SoelaPlay）：</strong>SoelaPhoto では写真・動画ライブラリの表示、EXIFメタデータ（撮影日時・位置情報・カメラ機種）の読み取り、およびユーザー操作によるお気に入り・非表示・削除の反映に使用します。SoelaPin では選択した写真への位置情報（EXIF）書き込みおよび撮影日時の照合のために使用します。SoelaWeb ではユーザーがWebページ上の画像を保存する操作を行った場合にのみ写真ライブラリへの追加に使用します。SoelaPlay では端末内の動画をオフライン再生・保管庫へ取り込むために使用します。</li>
-        <li><strong>Face ID / Touch ID（SoelaPlay / SoelaPhoto）：</strong>SoelaPlay ではアプリ起動時および保管庫のロック解除時の本人確認に、SoelaPhoto では非表示アルバム閲覧時の本人確認にのみ端末内で使用します。生体認証情報がアプリへ共有されることはありません。</li>
+        <li><strong>カメラ（SoelaSnap）：</strong>静止画の写真撮影（ロック画面カメラ拡張機能からの撮影を含む）のためにのみ端末内で使用します。撮影した画像が外部サーバーへ送信されることはありません。</li>
+        <li><strong>位置情報（SoelaPin / SoelaPhoto / SoelaSnap）：</strong>SoelaPin では撮影時のGPS移動ログの記録、地図上の現在地表示、およびバックグラウンドでの録り忘れ防止ログ記録（Pro機能）のためにのみ端末内で使用します。SoelaPhoto では撮影地マップでの現在地表示（任意）のためにのみ端末内で使用します。SoelaSnap では設定で有効にした場合に限り、撮影した写真のEXIF情報へ位置情報を付与するために端末内で使用します。位置情報データを外部サーバーへ送信することはありません。</li>
+        <li><strong>写真ライブラリ（SoelaPhoto / SoelaPin / SoelaSnap / SoelaWeb / SoelaPlay）：</strong>SoelaPhoto では写真・動画ライブラリの表示、EXIFメタデータ（撮影日時・位置情報・カメラ機種）の読み取り、およびユーザー操作によるお気に入り・非表示・削除の反映に使用します。SoelaPin では選択した写真への位置情報（EXIF）書き込みおよび撮影日時の照合のために使用します。SoelaSnap ではユーザーが本保存または選別で選んだ写真の保存、および直近のライブラリ写真の整理・削除のために使用します。SoelaWeb ではユーザーがWebページ上の画像を保存する操作を行った場合にのみ写真ライブラリへの追加に使用します。SoelaPlay では端末内の動画をオフライン再生・保管庫へ取り込むために使用します。</li>
+        <li><strong>Face ID / Touch ID（SoelaPlay / SoelaPhoto / SoelaSnap）：</strong>SoelaPlay ではアプリ起動時および保管庫のロック解除時の本人確認に、SoelaPhoto では非表示アルバム閲覧時の本人確認に、SoelaSnap では「保管」フォルダのロック解除時の本人確認（任意）にのみ端末内で使用します。生体認証情報がアプリへ共有されることはありません。</li>
         <li><strong>通知（SoelaPin）：</strong>移動ログ記録中にアプリが予期せず終了した場合の中断通知など、ローカル通知の表示のみに使用します。</li>
       </ul>
 
@@ -45,6 +47,7 @@
         <li><strong>SoelaPin：</strong>地図表示のための Apple MapKit 通信、アプリ内課金（Pro版買い切り・購入復元）のための Apple StoreKit 通信、および iCloud Drive 同期（ユーザーご自身の iCloud 領域へのアクセス）のみを行います。</li>
         <li><strong>SoelaPhoto：</strong>地図表示のための Apple MapKit 通信、アプリ内課金（Pro版買い切り・購入復元）のための Apple StoreKit 通信、およびユーザーが有効にした場合の iCloud 写真メタデータ取得・iCloud Private（CloudKit）端末間同期（ご自身の Apple iCloud 領域へのアクセス）のみを行います。</li>
         <li><strong>SoelaPlay：</strong>外部サーバーへの通信は一切行わず、端末内のみで完結して動作します。</li>
+        <li><strong>SoelaSnap：</strong>外部サーバーへの通信は一切行わず、端末内のみで完結して動作します。</li>
       </ul>
 
       <h2>5. アプリ内課金</h2>
@@ -56,19 +59,20 @@
 
     <div data-lang="en">
       <h1>Privacy Policy</h1>
-      <p class="lead">Last Updated: December 27, 2026 (Applies to SoelaWeb, SoelaPin, SoelaPlay, SoelaPhoto, SoelaVolt, and SoelaVer)</p>
+      <p class="lead">Last Updated: December 27, 2026 (Applies to SoelaWeb, SoelaPin, SoelaPlay, SoelaPhoto, SoelaSnap, SoelaVolt, and SoelaVer)</p>
 
       <h2>1. Data Collection</h2>
       <p>The Soela series apps developed by Daisuke Takasao do not collect, transmit, or sell your personal data. We do not include third-party advertising SDKs, analytics SDKs, or cross-app tracking.</p>
 
       <h2>2. Local & iCloud Storage</h2>
-      <p>All app data—including bookmarks, tab state, GPS movement logs, favorite spots, camera EXIF caches, and preferences—is stored solely in the app's dedicated storage area on your device. When using SoelaPin's iCloud Drive sync or SoelaPhoto's iCloud sync, the relevant data is synchronized directly and securely to your personal Apple iCloud storage (iCloud Drive or CloudKit Private database). Data is never stored on or transmitted to developer servers. Uninstalling the app removes its local data.</p>
+      <p>All app data—including bookmarks, tab state, GPS movement logs, favorite spots, camera EXIF caches, staged and vault photos, and preferences—is stored solely in the app's dedicated storage area on your device. When using SoelaPin's iCloud Drive sync or SoelaPhoto's iCloud sync, the relevant data is synchronized directly and securely to your personal Apple iCloud storage (iCloud Drive or CloudKit Private database). Data is never stored on or transmitted to developer servers. Uninstalling the app removes its local data.</p>
 
       <h2>3. Permissions Usage</h2>
       <ul>
-        <li><strong>Location (SoelaPin / SoelaPhoto):</strong> Used strictly on-device in SoelaPin to record GPS tracks during photo shoots, display your position on the map, and optionally record background backup logs (Pro feature), and in SoelaPhoto optionally to display your current location on the photo map. Location data is never sent to developer servers.</li>
-        <li><strong>Photo Library (SoelaPhoto / SoelaPin / SoelaWeb / SoelaPlay):</strong> SoelaPhoto displays your photo and video library, reads EXIF metadata (timestamps, locations, and camera models), and applies user-initiated favorite, hide, and delete actions. SoelaPin reads photo timestamps and writes GPS EXIF metadata directly to user-selected photos. SoelaWeb requests add-only access only when you explicitly save an image from a web page. SoelaPlay accesses videos strictly on-device for offline playback and vault import.</li>
-        <li><strong>Face ID / Touch ID (SoelaPlay / SoelaPhoto):</strong> Used strictly on-device to unlock the app/private vault in SoelaPlay and the Hidden album in SoelaPhoto. Biometric data is never accessible to the app.</li>
+        <li><strong>Camera (SoelaSnap):</strong> Used strictly on-device to capture still photos (including from the Lock Screen capture extension). Captured photos are never sent to external servers.</li>
+        <li><strong>Location (SoelaPin / SoelaPhoto / SoelaSnap):</strong> Used strictly on-device in SoelaPin to record GPS tracks during photo shoots, display your position on the map, and optionally record background backup logs (Pro feature), in SoelaPhoto optionally to display your current location on the photo map, and in SoelaSnap optionally when enabled to embed GPS EXIF coordinates into captured photos. Location data is never sent to developer servers.</li>
+        <li><strong>Photo Library (SoelaPhoto / SoelaPin / SoelaSnap / SoelaWeb / SoelaPlay):</strong> SoelaPhoto displays your photo and video library, reads EXIF metadata (timestamps, locations, and camera models), and applies user-initiated favorite, hide, and delete actions. SoelaPin reads photo timestamps and writes GPS EXIF metadata directly to user-selected photos. SoelaSnap saves photos you choose to keep and optionally helps organize or delete recent library photos. SoelaWeb requests add-only access only when you explicitly save an image from a web page. SoelaPlay accesses videos strictly on-device for offline playback and vault import.</li>
+        <li><strong>Face ID / Touch ID (SoelaPlay / SoelaPhoto / SoelaSnap):</strong> Used strictly on-device to unlock the app/private vault in SoelaPlay, the Hidden album in SoelaPhoto, and the optional in-app Vault folder in SoelaSnap. Biometric data is never accessible to the app.</li>
         <li><strong>Notifications (SoelaPin):</strong> Used solely for local alerts (such as notifying you if background track recording was unexpectedly terminated).</li>
       </ul>
 
@@ -78,6 +82,7 @@
         <li><strong>SoelaPin:</strong> Uses Apple MapKit for map tiles/geocoding, Apple StoreKit for optional one-time Pro purchase and restoration, and Apple CloudDocuments for optional personal iCloud Drive sync.</li>
         <li><strong>SoelaPhoto:</strong> Uses Apple MapKit for map tiles/geocoding, Apple StoreKit for optional one-time Pro purchase and restoration, and—only when enabled by the user—iCloud photo metadata fetching and CloudKit Private database sync within your personal Apple iCloud account.</li>
         <li><strong>SoelaPlay:</strong> Operates completely offline on your device without external network communication.</li>
+        <li><strong>SoelaSnap:</strong> Operates completely offline on your device without external network communication.</li>
       </ul>
 
       <h2>5. In-App Purchases</h2>

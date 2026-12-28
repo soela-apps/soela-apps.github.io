@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoelaArc — Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">Soela</a>
+      <div class="nav-links">
+        <a href="index.html"><span data-lang="ja">一覧</span><span data-lang="en">All Apps</span></a>
+        <a href="privacy.html"><span data-lang="ja">プライバシー</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" onclick="toggleLang()">EN / 日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div data-lang="ja">
+      <span class="badge arc">写真・動画の退避・軽量化・統合</span>
+      <h1>SoelaArc サポート</h1>
+      <p class="lead">元の写真・動画は安全に残したまま、容量だけをすっきり軽くする可逆アーカイブ＆スリム化アプリ。</p>
+
+      <h2>主な機能</h2>
+      <ul>
+        <li><strong>無劣化退避＋可逆リンク台帳：</strong>iPhone・iPad・Mac の「写真」ライブラリ内の大容量4K動画や写真を、Google ドライブ（ご自身のアカウント・<code>drive.file</code> スコープのみ）や「ファイル」アプリのフォルダ／外付けSSDへ無劣化で退避。MD5チェックサムと可逆台帳（<code>manifest.json</code>）で紐づけるため、いつでも元の画質へ復元できます。</li>
+        <li><strong>Live Photo・編集前原本も保護：</strong>未編集の原本に加え、Live Photo のペア動画や編集データもコンパニオンとして漏れなく退避します。</li>
+        <li><strong>画質比較プレビュー＆柔軟な圧縮設定：</strong>処理前にお試し変換で原本と軽量版を見比べ可能。写真の解像度（2048px / 2560px / 4K / 元解像度）・画質プリセット、動画の解像度・品質（HEVC / H.264）を選べます。</li>
+        <li><strong>3工程の進捗表示＆自動再開：</strong>「取得 → 処理 → 保存」の3工程をリアルタイムに表示。別アプリへ切り替えて中断した場合も、ダウンロード済みファイルを再利用して自動再開します（10GB超の長尺4K動画は充電中や Mac での実行がおすすめです）。</li>
+        <li><strong>Google フォト Takeout ZIP 統合：</strong>Google Takeout の ZIP ファイルを直接ストリーミング解析（ZIP64・CRC32検証対応）。撮影日時と画像ハッシュで重複を確認し、既存ライブラリへ安全に合流・原本救出リンクできます。</li>
+        <li><strong>無料枠＆買い切り Pro：</strong>容量スキャン・画質比較プレビューは回数無制限・無料。退避・スリム化・ZIP統合を5件まで無料でお試しでき、買い切り（ファミリー共有対応）で無制限に利用できます。</li>
+      </ul>
+
+      <h2>よくある質問</h2>
+      <div class="box">
+        <h3>Q. 退避した写真や動画は開発者のサーバーに送られますか？</h3>
+        <p>いいえ。退避データはお客様ご自身の Google ドライブまたは指定されたローカルフォルダ／外付けSSDにのみ直接保存されます。開発者のサーバーへ画像・動画・個人情報を送信することはありません。</p>
+
+        <h3>Q. Google ドライブ連携でどの権限を使いますか？</h3>
+        <p><code>drive.file</code>（SoelaArc が作成したファイルとフォルダのみ）および、Google フォト Picker 利用時のみ選択したメディアの読み取り権限（<code>photospicker.mediaitems.readonly</code>）に限定しています。他のドライブファイルや写真全体をアプリが読み取ることはありません。</p>
+
+        <h3>Q. 10GB を超えるとても長い 4K 動画はどう処理すればよいですか？</h3>
+        <p style="margin:0">長尺・超大容量動画は端末の空き容量と処理時間を多く消費します。iPhone では充電しながら「おやすみ暗転モード」での実行を、10GB超の超長尺動画は iPad や Mac での実行をおすすめします。</p>
+      </div>
+
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告や機能のご要望は <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaArc%5D%20">soela.apps@gmail.com</a> までお気軽にご連絡ください。</p>
+      <p><a href="privacy.html">プライバシーポリシーを見る →</a></p>
+    </div>
+
+    <div data-lang="en">
+      <span class="badge arc">Photo &amp; Video Archive, Slim &amp; Merge</span>
+      <h1>SoelaArc Support</h1>
+      <p class="lead">Keep every original safe while dramatically reducing photo and video storage with reversible archiving and smart slimming.</p>
+
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>Lossless Backup &amp; Reversible Ledger:</strong> Archive large 4K videos and photos directly to your personal Google Drive (<code>drive.file</code> scope only) or any Files folder / external SSD. Verified MD5 checksums and a reversible ledger (<code>manifest.json</code>) let you restore full-quality originals anytime.</li>
+        <li><strong>Live Photos &amp; Unedited Originals Protected:</strong> Unedited primary originals plus Live Photo paired videos, edited renders, and adjustment data are archived together as companions.</li>
+        <li><strong>A/B Quality Preview &amp; Flexible Presets:</strong> Preview side-by-side before running a batch. Choose photo resolution (2048px, 2560px, 4K, original) and quality, plus video resolution and codec (HEVC / H.264).</li>
+        <li><strong>3-Stage Progress &amp; Auto-Resume:</strong> Track Fetch, Process, and Save in real time. If interrupted by switching apps, SoelaArc resumes automatically while reusing already-downloaded files. (For very long 10 GB+ 4K videos, running while charging or on Mac is recommended.)</li>
+        <li><strong>Google Takeout ZIP Merge:</strong> Stream-scan Takeout ZIP archives (ZIP64 &amp; CRC32 verified), detect duplicates via timestamps and perceptual hashes, and merge safely or rescue originals without inflating library storage.</li>
+        <li><strong>Free Trial &amp; One-Time Pro:</strong> Library scanning and A/B previews are unlimited and free. Try up to 5 archive/slim/merge items for free, then unlock unlimited use with a one-time Pro purchase (Family Sharing enabled).</li>
+      </ul>
+
+      <h2>FAQ</h2>
+      <div class="box">
+        <h3>Q. Are my photos or videos sent to developer servers?</h3>
+        <p>No. Archived files are stored solely in your own Google Drive or the local folder / external SSD you select. Nothing is uploaded to developer servers.</p>
+
+        <h3>Q. Which Google Drive permissions does SoelaArc request?</h3>
+        <p>Only <code>drive.file</code> (files and folders created by SoelaArc itself) and, when you choose to import via Google Photos Picker, read-only access to the specific items you select (<code>photospicker.mediaitems.readonly</code>).</p>
+
+        <h3>Q. What is the best way to process 10 GB+ 4K videos?</h3>
+        <p style="margin:0">Very long 4K videos need significant temporary free space and time. On iPhone, keep the device plugged in with Dim Screen Mode enabled; for 10 GB+ videos, running SoelaArc on iPad or Mac is recommended.</p>
+      </div>
+
+      <h2>Contact</h2>
+      <p>For bug reports or feedback, please email <a href="mailto:soela.apps@gmail.com?subject=%5BSoelaArc%5D%20">soela.apps@gmail.com</a>.</p>
+      <p><a href="privacy.html">View Privacy Policy →</a></p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Daisuke Takasao (Soela Apps) · <a href="index.html">Home</a> · <a href="privacy.html">Privacy</a>
+  </footer>
+
+  <script>
+    if (navigator.language && !navigator.language.startsWith('ja')) {
+      document.body.classList.add('en');
+    }
+    function toggleLang() {
+      document.body.classList.toggle('en');
+    }
+  </script>
+</body>
+</html>
